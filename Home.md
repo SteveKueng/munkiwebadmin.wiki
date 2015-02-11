@@ -1,5 +1,7 @@
 # Getting started
 
+![Dashboard](dashboard,png)
+
 ### Install on OS X:
   
 Install virtualenv:

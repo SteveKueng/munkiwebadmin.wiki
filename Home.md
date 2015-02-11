@@ -1,6 +1,6 @@
 # Getting started
 
-![Dashboard](dashboard.png)
+![Dashboard](/SteveKueng/munkiwebadmin/wiki/dashboard.png)
 
 ### Install on OS X:
   

@@ -1,5 +1,3 @@
-[[Home|home]]
-
-[[Getting started|getting started]]
-
-[[Permissions|permissions]]
+* [[Home|home]]
+* [[Getting started|getting started]]
+* [[Permissions|permissions]]

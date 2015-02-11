@@ -1,5 +1,3 @@
-
-## Getting started
 ### Install on OS X:
   
 Install virtualenv:

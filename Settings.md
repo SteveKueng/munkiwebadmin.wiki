@@ -2,8 +2,8 @@ The following settings can be changed in settings.py
 
 ### Munki repository and icons Folder
 Set the path to your munki repo and your icon folder
-    MUNKI_REPO_DIR = '/Users/Shared/munkirepo'
-    ICONS_DIR = 'icons/'
+`MUNKI_REPO_DIR = '/Users/Shared/munkirepo'`
+`ICONS_DIR = 'icons/'`
 
 ### Git
 If your munki repo is a git repository add the path to the git client.

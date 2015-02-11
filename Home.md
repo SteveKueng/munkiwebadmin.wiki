@@ -1,6 +1,6 @@
 # Getting started
 
-![Dashboard](dashboard,png)
+![Dashboard](dashboard.png)
 
 ### Install on OS X:
   

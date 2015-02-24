@@ -63,6 +63,13 @@ or
 
 copy munkiwebadmin-config, preflight, postlfight and report_broken_client from the scripts directory into the munki directory on your clients (/usr/local/munki)
 
+    cp munkiwebadmin-config /usr/local/munki
+    cp preflight /usr/local/munki
+    cp postlfight /usr/local/munki
+    cp report_broken_client /usr/local/munki
+
+    chmod 755 /usr/local/munki/*
+
 run munki!
 
 

@@ -1,3 +1,5 @@
+## MunkiWeBAdmin
+
 The following settings can be changed in settings.py
 
 ### Munki repository and icons Folder
@@ -62,3 +64,7 @@ A list of strings representing the host/domain names that this Django site can s
     	'munkiwebadmin.example.com',
     	'webadmin.example.com',
     ]
+
+## Pre-/Postfilght scripts
+
+The following settings can be changed in munkiwebadmin-config

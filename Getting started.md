@@ -26,7 +26,10 @@ Clone MunkiWebAdmin
 
     git clone https://github.com/SteveKueng/munkiwebadmin.git
     
-    cd munkiwebadmin/munkiwebadmin
+    cd munkiwebadmin
+    git checkout tags/v0.1
+
+    cd munkiwebadmin
     cp settings_template.py settings.py
     
 Edit settings.py:
@@ -42,6 +45,10 @@ Edit settings.py:
     python manage.py syncdb
     python manage.py collectstatic
     python manage.py runserver 0.0.0.0:8000
+
+
+open the webadmin and login
+go to the admin interface and create a new user. (needed for the report scritps)
 
 
 ### prepare Clients

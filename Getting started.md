@@ -1,4 +1,4 @@
-### Install on OS X:
+### Install webadmin on OS X:
   
 Install virtualenv:
 
@@ -42,3 +42,27 @@ Edit settings.py:
     python manage.py syncdb
     python manage.py collectstatic
     python manage.py runserver 0.0.0.0:8000
+
+
+### prepare Clients
+Edit the munkiwebadmin-config:
+
+    MWA_HOST="http://localhost:8000"
+
+    username="reportuser"
+    password="report"
+
+    businessunit=""
+
+    MWA_ALLOWED_NETWORKS=( )
+
+
+use the create-mwa-scripts-install.sh for createing an pkg and roll it out with munki
+
+or
+
+copy munkiwebadmin-config, preflight, postlfight and report_broken_client from the scripts directory into the munki directory on your clients (/usr/local/munki)
+
+run munki!
+
+

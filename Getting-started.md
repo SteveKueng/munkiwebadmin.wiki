@@ -48,8 +48,8 @@ Edit settings.py:
 
 
 open the webadmin and login
-go to the admin interface and create a new user. (needed for the report scritps)
-
+go to the admin interface and create a new user. (needed for the report scritps) 
+[[more info|permissions]]
 
 ### prepare Clients
 Edit the munkiwebadmin-config:
@@ -78,5 +78,4 @@ copy munkiwebadmin-config, preflight, postlfight and report_broken_client from t
     chmod 755 /usr/local/munki/*
 
 run munki!
-
 

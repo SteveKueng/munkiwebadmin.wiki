@@ -21,6 +21,7 @@ Install django and tools for django
     pip install django==1.7.2  (Python2.7)
     
     pip install django-tokenapi==0.2.2
+    pip install django-guardian==1.2.5
  
 Clone MunkiWebAdmin
 

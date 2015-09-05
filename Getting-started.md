@@ -46,6 +46,7 @@ Edit settings.py:
     python manage.py syncdb
 
 if syncdb does not create any user execute:
+    
     python manage.py createsuperuser --username=admin
 
     python manage.py collectstatic

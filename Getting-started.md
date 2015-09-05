@@ -44,11 +44,15 @@ Edit settings.py:
 ---
     cd ..
     python manage.py syncdb
+
+if syncdb does not create any user execute:
+    python manage.py createsuperuser --username=admin
+
     python manage.py collectstatic
     python manage.py runserver 0.0.0.0:8000
 
 
-open the webadmin and login
+open the webadmin and login (http://localhost/admin)
 go to the admin interface and create a new user. (needed for the report scritps)
 [[more info|permissions]]
 

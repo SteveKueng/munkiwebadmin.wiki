@@ -1,5 +1,5 @@
 ### Install webadmin on OS X:
-  
+
 Install virtualenv:
 
     sudo easy_install virtualenv
@@ -14,25 +14,25 @@ Go in to the created virtual enviroment:
 
     cd munkiwebadmin_env
     source bin/activate
-  
+
 Install django and tools for django
 
     pip install django==1.6.9  (Python2.6)
     pip install django==1.7.2  (Python2.7)
-    
+
     pip install django-tokenapi==0.2.2
     pip install django-guardian==1.2.5
- 
+
 Clone MunkiWebAdmin
 
     git clone https://github.com/SteveKueng/munkiwebadmin.git
-    
+
     cd munkiwebadmin
-    git checkout tags/v0.1
+    git checkout tags/v0.3
 
     cd munkiwebadmin
     cp settings_template.py settings.py
-    
+
 Edit settings.py:
 
 * Set ADMINS to an administrative name and email
@@ -49,7 +49,7 @@ Edit settings.py:
 
 
 open the webadmin and login
-go to the admin interface and create a new user. (needed for the report scritps) 
+go to the admin interface and create a new user. (needed for the report scritps)
 [[more info|permissions]]
 
 ### prepare Clients
@@ -79,4 +79,3 @@ copy munkiwebadmin-config, preflight, postlfight and report_broken_client from t
     chmod 755 /usr/local/munki/*
 
 run munki!
-

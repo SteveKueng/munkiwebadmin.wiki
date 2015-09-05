@@ -49,7 +49,12 @@ if syncdb does not create any user execute:
     
     python manage.py createsuperuser --username=admin
 
-    python manage.py collectstatic
+collect all static files:
+
+    python manage.py collect static
+
+start webserver:
+
     python manage.py runserver 0.0.0.0:8000
 
 

@@ -1,5 +1,5 @@
 You can give every user permissions for accessing parts of the webadmin. 
-Use the admin interface (http://munkwebadmin.example.com:8000/admin/) for editing permissions.
+Use the admin interface (http://munkwebadmin.example.com/admin/) for editing permissions.
 
 "not used" means this permission is not used in the munkiwebadmin front end, only in the admin interface.
 

@@ -14,3 +14,20 @@ Run docker compose:
 ```bash
 docker-compose up -f docker-compose.prod.yml 
 ```
+
+### Docker variables
+Check ‘settings’ for more possible settings
+
+| Variable      | Usage         | Default|
+| ------------- |-------------|:------:|
+| APPNAME      | Django app name | _MunkiWebAdmin_ |
+| ALLOWED_HOSTS | django allowed hosts. e.g. _[ munkiwebadmin.example.com ]_ |_[ * ]_|
+| DEFAULT_MANIFEST | default manifest to use. _serail_number_ or _hostname_     |_serial_number_ |
+| DB | Database type. currently only postgres possible | postgres |
+| DB_NAME | Database name | _munkiwebadmin_db_ |
+| DB_USER | Database user     | _postgres_ |
+| DB_PASS | Database password | _postgres_ |
+| DB_HOST | Database host     | _db_       |
+| DB_PORT | Database port     | _5432_     |
+
+

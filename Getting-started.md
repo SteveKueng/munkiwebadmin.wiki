@@ -1,4 +1,4 @@
-### Install webadmin on OS X:
+### Install webadmin on macOS:
 
 Install virtualenv:
 

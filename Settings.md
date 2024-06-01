@@ -16,6 +16,8 @@ If further settings are required, the settings.py under app/munkiwebadmin can al
 
 ## Database
 The database is relevant for authentication and reports.
+| Setting      | Description         | Default|
+| ------------- |-------------|:------:|
 | DB | Database type (postgres/mysql/sqlite3) | _sqlite3_ (local database file) |
 | DB_NAME | Database name |  |
 | DB_USER | Database user |  |

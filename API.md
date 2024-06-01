@@ -15,36 +15,36 @@ Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=
 
 Note: this encoding is easily reversible, thus the recommendation to use https and special API users.
 
-Some examples of interacting with the API (where the server is running at http://localhost:8080):
+Some examples of interacting with the API (where the server is running at http://localhost:8000):
 
 ## GET:
 ```bash
 ##Get all manifests##
-curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" http://localhost:8080/api/manifests
+curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" http://localhost:8000/api/manifests
 
 ##Get all manifests, returning just the filenames##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
-     "http://localhost:8080/api/manifests?api_fields=filename"
+     "http://localhost:8000/api/manifests?api_fields=filename"
 
 ##Get all manifests that have testing in their catalogs##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
-     "http://localhost:8080/api/manifests?catalogs=testing"
+     "http://localhost:8000/api/manifests?catalogs=testing"
 
 ##Get all manifests that have testing in their catalogs, returning the filename and the catalog list##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
-     "http://localhost:8080/api/manifests?catalogs=testing&api_fields=filename,catalogs"
+     "http://localhost:8000/api/manifests?catalogs=testing&api_fields=filename,catalogs"
 
 ##Get a specific manifest##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
-     "http://localhost:8080/api/manifests/site_default"
+     "http://localhost:8000/api/manifests/site_default"
 
 ##Get all pkginfo items that have 'com.microsoft' in their receipts, returning only the filenames##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
-     "http://localhost:8080/api/pkgsinfo?receipts=com.microsoft&api_fields=filename"
+     "http://localhost:8000/api/pkgsinfo?receipts=com.microsoft&api_fields=filename"
 
 ##Get all pkginfo items that install configuration profiles, returning the filenames and the installer_item_location##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
-     "http://localhost:8080/api/pkgsinfo/?installer_item_location=.mobileconfig&api_fields=filename,installer_item_location"
+     "http://localhost:8000/api/pkgsinfo/?installer_item_location=.mobileconfig&api_fields=filename,installer_item_location"
 ```
 
 ## POST:
@@ -54,7 +54,7 @@ curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -H "Content-Type: application/json" \
      -X POST \
      --data '{"filename": "fakepkg-1.0.plist", "name": "fakepkg", "catalogs": ["testing"], "display_name": "Example pkg"}' \
-     http://localhost:8080/api/pkgsinfo
+     http://localhost:8000/api/pkgsinfo
 ```
 alternately:
 ```bash
@@ -62,7 +62,7 @@ curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -H "Content-Type: application/json" \
      -X POST \
      --data '{"name": "fakepkg", "catalogs": ["testing"], "display_name": "Example pkg"}' \
-     http://localhost:8080/api/pkgsinfo/fakepkg-1.0.plist
+     http://localhost:8000/api/pkgsinfo/fakepkg-1.0.plist
 ```
 
 ## PUT:
@@ -72,7 +72,7 @@ curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -H "Content-Type: application/json" \
      -X PUT \
      --data '{"name": "fakepkg", "catalogs": ["testing"], "display_name": "Example pkg"}' \
-     http://localhost:8080/api/pkgsinfo/fakepkg-1.0.plist
+     http://localhost:8000/api/pkgsinfo/fakepkg-1.0.plist
 ```
 
 ## PATCH:
@@ -82,7 +82,7 @@ curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -H "Content-Type: application/json" \
      -X PATCH \
      --data '{ "version": "1.0" }' \
-     http://localhost:8080/api/pkgsinfo/fakepkg-1.0.plist
+     http://localhost:8000/api/pkgsinfo/fakepkg-1.0.plist
 ```
 
 ## DELETE:
@@ -90,7 +90,7 @@ curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
 ##Delete a pkginfo item##
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -X DELETE \
-     http://localhost:8080/api/pkgsinfo/fakepkg-1.0.plist
+     http://localhost:8000/api/pkgsinfo/fakepkg-1.0.plist
 ```
 
 ## UPLOADING A NEW PKG OR ICON:
@@ -99,12 +99,12 @@ curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -X POST \
      -F filename=apps/Firefox-52-0.dmg \
      -F filedata=@/path/to/local_file.dmg \
-     http://localhost:8080/api/pkgs
+     http://localhost:8000/api/pkgs
 ```
 alternately:
 ```bash
 curl -H "Authorization: Basic dXNlcm5hbWU6cGFzc3dvcmQ=" \
      -X POST \
      -F filedata=@/path/to/local_file.png \
-     http://localhost:8080/api/icons/Firefox.png
+     http://localhost:8000/api/icons/Firefox.png
 ```

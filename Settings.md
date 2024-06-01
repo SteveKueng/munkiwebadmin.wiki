@@ -11,6 +11,8 @@ If further settings are required, the settings.py under app/munkiwebadmin can al
 | DEFAULT_MANIFEST | shows a default manifest for clients in reports. (serial_number/device_name) | _DEFAULT_MANIFEST_ |
 | REPO_MANAGEMENT_ONLY | If true, disables all the report functionality and only uses repo management | _False_ |
 | SECRET_KEY | Djange app secret. Set it to something secret for you | _CHANGEME!!!_ |
+| ALLOWED_HOSTS | Django allowed hosts. Change this to your URL | _localhost 127.0.0.1 [::1]_ |
+| CSRF_TRUSTED_ORIGINS | CSRF trusted origins. Change this to your URL | _http://localhost_ |
 
 ## Azure Auth
 | Setting      | Description         | Default|

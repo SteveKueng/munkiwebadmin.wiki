@@ -6,7 +6,6 @@
 [settings]: https://github.com/SteveKueng/munkiwebadmin/wiki/Settings
 [api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
 
-[api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
-[api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
-[api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
-[api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
+[docker]: https://github.com/SteveKueng/munkiwebadmin/wiki/Docker
+[munkiscripts]: https://github.com/SteveKueng/munkiwebadmin/wiki/MunkiScripts
+[permissions]: https://github.com/SteveKueng/munkiwebadmin/wiki/Permissions

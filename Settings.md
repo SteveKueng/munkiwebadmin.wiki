@@ -14,6 +14,15 @@ If further settings are required, the settings.py under app/munkiwebadmin can al
 | ALLOWED_HOSTS | Django allowed hosts. Change this to your URL | _localhost 127.0.0.1 [::1]_ |
 | CSRF_TRUSTED_ORIGINS | CSRF trusted origins. Change this to your URL | _http://localhost_ |
 
+## Database
+The database is relevant for authentication and reports.
+| DB | Database type (postgres/mysql/sqlite3) | _sqlite3_ (local database file) |
+| DB_NAME | Database name |  |
+| DB_USER | Database user |  |
+| DB_PASS | Database password |  |
+| DB_HOST | Database server |  |
+| DB_PORT | Database server port |  |
+
 ## Azure Auth
 | Setting      | Description         | Default|
 | ------------- |-------------|:------:|

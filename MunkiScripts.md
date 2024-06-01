@@ -2,7 +2,7 @@
 ### 1. Download
 Check out the dropdown and download the .pkg
 
-![Download scripts screenshot](doc/ScreenShot2.png "")
+
 
 ### 2. Install munkiscripts
 Double klick on the .pkg

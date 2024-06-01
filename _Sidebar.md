@@ -1,11 +1,23 @@
-# Menu
+# Home
+* [Home][home]
 * [Getting started][gettingstarted]
-* [Settings][settings]
 
+## Setup
+* [Docker][docker]
+
+## Configuration
+* [Settings][settings]
+* [Permissions][permissions]
+* [API][api]
+
+## Reports
+* [MunkiScripts][munkiscripts]
+
+
+[home]: https://github.com/SteveKueng/munkiwebadmin/wiki
 [gettingstarted]: https://github.com/SteveKueng/munkiwebadmin/wiki/Getting-started
+[docker]: https://github.com/SteveKueng/munkiwebadmin/wiki/Docker
 [settings]: https://github.com/SteveKueng/munkiwebadmin/wiki/Settings
 [api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
-
-[docker]: https://github.com/SteveKueng/munkiwebadmin/wiki/Docker
 [munkiscripts]: https://github.com/SteveKueng/munkiwebadmin/wiki/MunkiScripts
 [permissions]: https://github.com/SteveKueng/munkiwebadmin/wiki/Permissions

@@ -5,6 +5,7 @@
 ## Setup
 * [Docker][docker]
 * [AzureWebApp][azurewebapp]
+* [AzureAuth][azureauth]
 
 ## Configuration
 * [Settings][settings]

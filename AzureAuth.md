@@ -1,14 +1,15 @@
 Redirect URIs
 https://<your domain>/oauth2/callback
 
-
-export CLIENT_ID=""
-export CLIENT_SECRET=""
-export TENANT_ID=""
+`
+CLIENT_ID=""
+CLIENT_SECRET=""
+TENANT_ID=""
+`
 
 optional settings:
 
-export ENTRA_ONLY='True'
+ENTRA_ONLY='True'
 
-export STAFF_USERS="WebAdminStaffUsers"
-export SUPER_USERS="WebAdminSuperUsers"
+STAFF_USERS="WebAdminStaffUsers"
+SUPER_USERS="WebAdminSuperUsers"

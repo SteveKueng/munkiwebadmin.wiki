@@ -24,3 +24,4 @@
 [api]: https://github.com/SteveKueng/munkiwebadmin/wiki/API
 [munkiscripts]: https://github.com/SteveKueng/munkiwebadmin/wiki/MunkiScripts
 [permissions]: https://github.com/SteveKueng/munkiwebadmin/wiki/Permissions
+[azureauth]: https://github.com/SteveKueng/munkiwebadmin/wiki/AzureAuth

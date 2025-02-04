@@ -29,7 +29,7 @@ The easiest way is to install it via Homebrew. (follow this article to install H
 
 ### install requirements
 
-    pip install -r app/requirements.txt
+    pip install -r requirements.txt
 
 ### create admin user
 

@@ -24,7 +24,7 @@ The easiest way is to install it via Homebrew. (follow this article to install H
 
 ### Create virtual env and activate it
 
-    python -m venv ./virtualenv
+    python3 -m venv ./virtualenv
     source virtualenv/bin/activate
 
 ### install requirements

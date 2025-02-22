@@ -19,8 +19,8 @@ The easiest way is to install it via Homebrew. (follow this article to install H
 ### clone munkiwebadmin
 
     cd ~
-    git clone https://github.com/SteveKueng/munkiwebadmin.git
-    cd munkiwebadmin
+    git clone https://github.com/SteveKueng/mwa3.git
+    cd mwa3
 
 ### Create virtual env and activate it
 
